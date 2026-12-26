@@ -4,6 +4,8 @@ Vine a comprar una cama para mi perro. ¿Por qué estoy girando una ruleta?
 
 **0.2.1 · Experimental.** Un botón limpia Temu. El mismo botón lo restaura. La limpieza pone primero el producto, su precio y sus condiciones en la portada, la búsqueda, las categorías, las fichas y el carrito. Se probó en la tienda real de México con ventana de escritorio. Otras regiones e idiomas solo se han probado sin conexión.
 
+**[Descargar el ZIP 0.2.1](https://github.com/ItzMolt33n/make-temu-usable/raw/main/make-temu-usable-0.2.1.zip)** · [Cómo instalar](#instalar-la-extensión)
+
 [English](README.md) · [Resultados](docs/testing.md) · [Privacidad](PRIVACY.md)
 
 Para probarla en Temu, [carga la extensión](#instalar-la-extensión) y abre una ficha en una pestaña nueva. La limpieza viene activada. Comprueba que el precio se agranda y el botón cambia a carbón.
@@ -37,7 +39,7 @@ Las dos imágenes muestran la misma ficha ficticia en talla S. En esta demo la l
 
 ## Instalar la extensión
 
-1. Descarga este repositorio y conserva [extension](extension/) en una ubicación estable. Si una publicación ofrece `make-temu-usable-0.2.1.zip`, también puedes extraerlo en una carpeta vacía.
+1. Descarga [`make-temu-usable-0.2.1.zip`](https://github.com/ItzMolt33n/make-temu-usable/raw/main/make-temu-usable-0.2.1.zip) y extráelo en una carpeta vacía y permanente. Si descargaste el repositorio completo, usa su carpeta [extension](extension/).
 2. En `chrome://extensions`, activa el modo desarrollador y elige **Cargar descomprimida**. Selecciona la carpeta que contiene `manifest.json`.
 3. Abre **Make Temu Usable** desde Extensiones. El panel toma el idioma de Chrome: español, inglés, francés, alemán, italiano o portugués. Recurre al inglés para otros idiomas. El botón nombra la acción que hará. **Restaurar Temu** significa que la limpieza está activada. **Limpiar Temu** significa que está desactivada. Indica tu ajuste, no confirma que la pestaña actual sea compatible.
 

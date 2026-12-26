@@ -1,6 +1,7 @@
 node_modules/
 .test-*/
 *.zip
+!make-temu-usable-0.2.1.zip
 test-results/
 .DS_Store
 Thumbs.db

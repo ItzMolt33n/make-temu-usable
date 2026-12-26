@@ -4,6 +4,8 @@ I came here to buy a dog bed. Why am I spinning a wheel?
 
 **0.2.1 · Experimental.** One button cleans Temu. The same button restores it. Cleaning puts the product, its price and its conditions first on the home page, search, categories, product pages and the cart. Tested on the live store in Mexico with a desktop window. Other regions and languages have only been tested offline.
 
+**[Download the 0.2.1 ZIP](https://github.com/ItzMolt33n/make-temu-usable/raw/main/make-temu-usable-0.2.1.zip)** · [How to install](#load-the-extension)
+
 [Español](README.es.md) · [Test evidence](docs/testing.md) · [Privacy](PRIVACY.md)
 
 To try it on Temu, [load the extension](#load-the-extension) and open a product in a new tab. Cleaning is on by default. Check for a larger price and a dark button.
@@ -37,7 +39,7 @@ Both screenshots show the same simulated product in size S. In this demo cleanin
 
 ## Load the extension
 
-1. Download this repository and keep the [extension](extension/) directory in a permanent location. If a release offers `make-temu-usable-0.2.1.zip`, you can extract that to an empty folder instead.
+1. Download [`make-temu-usable-0.2.1.zip`](https://github.com/ItzMolt33n/make-temu-usable/raw/main/make-temu-usable-0.2.1.zip) and extract it to an empty, permanent folder. If you downloaded the whole repository, use its [extension](extension/) directory instead.
 2. Open `chrome://extensions`, enable Developer mode and select **Load unpacked**. Choose the folder containing `manifest.json`.
 3. Open **Make Temu Usable** from Extensions. The panel follows Chrome's language: English, Spanish, French, German, Italian or Portuguese, with English as the fallback. The button names the action it will take. **Restore Temu** means cleaning is on. **Clean Temu** means it is off. It reports your setting, not a match on the current tab.
 
