@@ -89,15 +89,30 @@ const frame=p=>p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>req
   assert.equal(await p.textContent("#buy"),"Add to cart");
   assert.equal(await p.textContent("[data-mtu-title-toggle]"),"Show full title");
   const card='<div role="group"><div data-tooltip="goodContainer-1"><h3>Product</h3><span data-type="price">12</span><span class="label">'+ad+'</span></div></div>';
-  for(const path of ["/search_result.html","/category.html","/"]){
+  for(const path of ["/search_result.html","/category.html","/hogar-y-cocina-o3-36.html","/-o3-1107.html","/channel/best-sellers.html","/"]){
     await navigate("/"+region+path,'<div id="home_recommend_list">'+card.repeat(2)+'</div>',lang);
-    assert.equal(await count('main [data-mtu-part="hide"]'),2);
+    assert.equal(await count('main [data-mtu-part="hide"]'),2,"not cleaned "+path);
     const scans=await p.evaluate(()=>window.scans);
     await p.evaluate(()=>{for(let i=0;i<100;i++)document.querySelector(".label").textContent="12 "+i});
     await frame(p);
     assert.equal(await count('main [data-mtu-part="hide"]'),1);
     assert.equal(await p.evaluate(()=>window.scans),scans);
   }
+  // Home draws a black pill behind the hovered header control. Its dark text must show.
+  const pills=await p.evaluate(async()=>{
+    const nav=document.querySelector('#mainHeader [role="navigation"]'),row=document.createElement("div"),style=document.createElement("style");
+    row.id="pills";row.innerHTML='<a href="/new">New</a><div class="wrap"><div role="button" aria-haspopup="true">Categories<div class="menu"><a href="/x">Hot</a></div></div></div><div role="link" aria-label="Cart">Cart</div>';
+    style.textContent='#pills a::after,#pills .wrap::after,#pills [role=link]::after{content:"";background:#000}#pills .menu a::after{background:rgba(0,0,0,.03)}';
+    document.head.append(style);nav.append(row);
+    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+    const bg=s=>getComputedStyle(row.querySelector(s),"::after").backgroundColor,out=[":scope > a",".wrap",'[role=link]',".menu a"].map(bg);
+    row.remove();style.remove();return out;
+  });
+  assert.deepEqual(pills,["rgb(241, 241, 239)","rgb(241, 241, 239)","rgb(241, 241, 239)","rgba(0, 0, 0, 0.03)"]);
+  // Best sellers wrap each card once, search results twice. A hidden ad leaves no gap in either.
+  const cell=(id,inner,label)=>'<div id="'+id+'" style="width:100px;height:90px">'+(inner?"<div>":"")+card.replace('class="label">'+ad,'class="label">'+label)+(inner?"</div>":"")+'</div>';
+  await navigate("/"+region+"/channel/best-sellers.html",'<div role="region" style="display:flex">'+cell("one",false,ad)+cell("two",false,"12")+cell("three",true,ad)+cell("four",true,"12")+'</div>',lang);
+  for(const [id,seen] of [["one",false],["two",true],["three",false],["four",true]])assert.equal(await p.locator("#"+id).isVisible(),seen,"cell "+id);
   console.log("PASS",lang,unit,"icons, action, variants, modal, navigation, listing batch");
  }
  // Red annotations: hide only separate decorations and keep real controls.

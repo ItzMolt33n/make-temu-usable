@@ -15,6 +15,8 @@
   const path = /^\/(?:[a-z]{2}(?:-[a-z]{2,4})?\/)?([^/]*)$/i;
   function route() {
     if (/^\/[a-z]{2}(?:-[a-z]{2,4})?$/i.test(location.pathname)) return "home";
+    // Best sellers, new arrivals and similar lists live one folder down.
+    if (/^\/(?:[a-z]{2}(?:-[a-z]{2,4})?\/)?channel\/[\w-]+\.html$/i.test(location.pathname)) return "list";
     const match = location.pathname.match(path);
     if (!match) return "";
     const slug = match[1];
@@ -23,7 +25,7 @@
     if (/^(?:cart|shopping_cart|checkout|pay(?:ment)?|order|login|sign[_-]?in|address|account|verification|captcha|security)(?:[_.-]|$)/i.test(slug)) return "";
     if (/^(?:.+-g-\d+|goods)\.html$/i.test(slug)) return "product";
     if (/^(?:index\.html)?$/i.test(slug)) return "home";
-    return /^(?:search_result|search|category|categories|channel|.+-cat-\d+|.+-o-\d+)\.html$/i.test(slug) ? "list" : "";
+    return /^(?:search_result|search|category|categories|channel|.+-cat-\d+|.*-o\d*-\d+)\.html$/i.test(slug) ? "list" : "";
   }
   function language() {
     const key = document.documentElement.lang.toLowerCase().split(/[-_]/)[0];

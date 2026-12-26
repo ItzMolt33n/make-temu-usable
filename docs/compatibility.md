@@ -1,4 +1,4 @@
-# Compatibilidad de la versión 0.2.0
+# Compatibilidad de la versión 0.2.1
 
 Chrome de escritorio en `https://www.temu.com/`. No funciona en la app ni en la versión móvil.
 
@@ -6,7 +6,7 @@ Chrome de escritorio en `https://www.temu.com/`. No funciona en la app ni en la 
 | --- | --- | --- |
 | Región | México | Estados Unidos |
 | Idioma de la tienda | Español | Inglés, francés, alemán, italiano y portugués, con cobertura parcial |
-| Páginas | Portada, búsqueda, fichas y carrito | Categorías |
+| Páginas | Portada, búsqueda, categorías, «Artículos más vendidos», «Lo nuevo», fichas y carrito | |
 | Ventana | 1920 px | 1280 y 768 px, y zoom de 200 % |
 
 [Pruebas y límites](testing.md).

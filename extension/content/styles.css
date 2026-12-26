@@ -522,6 +522,8 @@
     & svg:not([data-mtu-glyph],#searchBar *,[role="menu"] *,[role="dialog"] *,[fill="none"],[fill="#fb7701"],[fill="#ffffff" i]) {
       fill:currentColor !important;
     }
+    /* Temu draws a black pill behind the hovered control, made for white text. */
+    & :is(a[href],[role="link"],div:has(> :is(a[href],[role="button"]))):not(#searchBar *,[aria-haspopup] *,[role="menu"] *,[role="dialog"] *)::after { background-color:#f1f1ef !important; }
   }
   & > [role="main"] {
     height:auto !important; background:#fff !important;
@@ -633,7 +635,7 @@
   & > span:empty { background:none !important; border:0 !important; }
 }
 /* A hidden ad must not leave a hole in the grid. */
-[data-mtu-clean] [role="region"] > div:has(> div:only-child > [role="group"][data-mtu-part="hide"]:only-child) { display:none !important; }
+[data-mtu-clean] [role="region"] > div:has(> [role="group"][data-mtu-part="hide"]:only-child, > div:only-child > [role="group"][data-mtu-part="hide"]:only-child) { display:none !important; }
 
 /* In a narrow window the list header wraps into two rows. Keep the filters below it. */
 @media (max-width:768px) {

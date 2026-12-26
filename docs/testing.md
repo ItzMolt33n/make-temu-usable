@@ -1,4 +1,4 @@
-# Comprobación de 0.2.0
+# Comprobación de 0.2.1
 
 Última revisión: 26 de diciembre de 2026, en Windows con Google Chrome de escritorio y Node.js 24.
 
@@ -71,8 +71,13 @@ Temu México, con sesión iniciada, en español y a 1920 px. Se añadió un prod
 | Dos fichas | Color, talla, reseñas, detalles y precio desplegable. «Comprar ahora» sigue en su sitio tras elegir color. La ventana de envío sigue abierta tras 12 segundos. |
 | Botón de cantidad | Tras añadir, los signos − y + se ven y cambian la cantidad de 1 a 2 y de vuelta. |
 | Carrito | Cantidad, selección, eliminación y totales. La etiqueta de impuesto y el aviso sobre el precio se leen. |
+| Una categoría, «Artículos más vendidos» y «Lo nuevo» | Se limpian. En las dos listas los anuncios se ocultan sin dejar huecos. |
+| Menú del encabezado | «Lo nuevo», «Categorías» y el carrito se leen al pasar el cursor. |
+| Restaurar y Limpiar | Un clic en el panel cambió tres pestañas a la vez: ficha, categoría y portada. Cero marcas propias al restaurar. El color elegido y el precio no cambiaron. |
 
-**Sin comprobar en la tienda:** el botón Restaurar con esta versión, categorías, Estados Unidos, otros idiomas, otras anchuras y la etiqueta «MÁS RECOMPRADOS», que no apareció.
+La 0.2.1 corrige dos fallos de la versión anterior que aparecieron en esta prueba: no limpiaba las categorías, «Artículos más vendidos» ni «Lo nuevo», y dejaba ilegible parte del menú al pasar el cursor.
+
+**Sin comprobar en la tienda:** Estados Unidos, otros idiomas, otras anchuras y la etiqueta «MÁS RECOMPRADOS», que no apareció.
 
 ## Límites
 
