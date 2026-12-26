@@ -1,0 +1,23 @@
+{
+  "description": {
+    "message": "Räumt Temu mit einem Klick auf. Entfernt Werbung, behält Preise und Bedingungen. Experimentelle, unabhängige Erweiterung."
+  },
+  "clean": {
+    "message": "Temu aufräumen"
+  },
+  "restore": {
+    "message": "Temu wiederherstellen"
+  },
+  "on": {
+    "message": "Aufräumen ist aktiviert"
+  },
+  "off": {
+    "message": "Aufräumen ist deaktiviert"
+  },
+  "error": {
+    "message": "Die Änderung konnte nicht gespeichert werden. Versuche es erneut."
+  },
+  "readError": {
+    "message": "Die Einstellung konnte nicht geladen werden. Öffne das Fenster erneut."
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.test-*/
+*.zip
+test-results/
+.DS_Store
+Thumbs.db

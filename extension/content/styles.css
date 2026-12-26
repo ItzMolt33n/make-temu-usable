@@ -1,0 +1,757 @@
+/* Only verified, individually marked nodes. No selectors for shop classes or generated IDs. */
+/* Covers the original page until the first clean frame. The engine removes the attribute. */
+:root[data-mtu-pending]::after {
+  content:""; position:fixed; inset:0; z-index:2147483647; background:white; pointer-events:none;
+}
+:root [data-mtu-clean] [data-mtu-part="hide"] { display:none !important; }
+[data-mtu-clean] [data-mtu-part="steady"], [data-mtu-clean] [data-mtu-part="quiet"] {
+  animation:none !important; opacity:1 !important; transform:none !important;
+  color:#555552 !important; background:white !important; font:400 14px/1.5 system-ui,sans-serif !important;
+  border:0 !important; padding:0 !important;
+}
+[data-mtu-clean] [data-mtu-part="steady"] { color:#20201f !important; }
+[data-mtu-clean] [data-mtu-part="minimum"] {
+  color:#20201f !important; font:500 16px/1.5 system-ui,sans-serif !important;
+  padding:0; background:white; border:0;
+}
+[data-mtu-clean] [data-mtu-part] {
+  font-family:system-ui,sans-serif; min-width:0; overflow-wrap:anywhere;
+}
+[data-mtu-clean] [data-mtu-part="sheet"], [data-mtu-clean] [data-mtu-part="reviews"] {
+  color:#20201f; background:white; width:min(1240px, 100% - 64px); margin:0 auto;
+  font:400 16px/1.5 system-ui,sans-serif;
+}
+[data-mtu-clean] [data-mtu-part="sheet"] {
+  display:grid; grid-template-columns:minmax(0,52fr) minmax(0,48fr); gap:40px; align-items:start;
+}
+[data-mtu-clean] [data-mtu-part="gallery"] { width:100%; }
+[data-mtu-clean] [data-mtu-part="summary"] { display:flex; flex-direction:column; gap:12px; padding:0; }
+[data-mtu-clean] [data-mtu-part="title"] {
+  color:#20201f; font-weight:700; font-size:clamp(28px,2.5vw,34px); line-height:1.16;
+  letter-spacing:-.025em; margin:0;
+}
+[data-mtu-clean] [data-mtu-part="seller"] { color:#555552; font-size:15px; }
+[data-mtu-clean] [data-mtu-part="rating"] > b { color:inherit; }
+[data-mtu-clean] [data-mtu-part="rating"] { color:#20201f; font-weight:600; }
+[data-mtu-clean] [data-mtu-part="price"] {
+  color:#20201f; font-size:clamp(32px,3vw,36px); font-weight:750; line-height:1.2; letter-spacing:-.025em;
+}
+[data-mtu-clean] [data-mtu-part="controls"], [data-mtu-clean] [data-mtu-part="warranty"] {
+  border:0; border-top:1px solid #e6e5e1; padding:16px 0 0; margin-top:4px;
+}
+[data-mtu-clean] [data-mtu-part="delivery"] {
+  color:#20201f; padding:4px 0; font-size:16px; background:white;
+}
+[data-mtu-clean] [data-mtu-part="choice"] {
+  border:1px solid #92928e; border-radius:8px; color:#20201f; background:white; min-height:44px;
+}
+[data-mtu-clean] [data-mtu-part="buy"] {
+  border-radius:12px; font:650 18px/1.4 system-ui,sans-serif; padding:12px 16px; min-height:52px;
+}
+[data-mtu-clean] [data-mtu-part="buy"]:enabled:not([aria-disabled="true"]) {
+  background:#20201f; color:white; border-color:#20201f;
+}
+[data-mtu-clean] [data-mtu-part="buy"]:enabled:not([aria-disabled="true"]):hover { background:#393936; }
+[data-mtu-clean] [data-mtu-part="buy"]:enabled:not([aria-disabled="true"]):active { background:#000; }
+[data-mtu-clean] [data-mtu-part="reviews"] {
+  margin-top:32px; border-top:1px solid #e6e5e1; padding-top:24px;
+}
+[data-mtu-clean] [data-mtu-part]:focus-visible { outline:3px solid #164bac; outline-offset:3px; }
+@media (max-width:900px) {
+  [data-mtu-clean] [data-mtu-part="sheet"], [data-mtu-clean] [data-mtu-part="reviews"] { width:calc(100% - 32px); }
+  [data-mtu-clean] [data-mtu-part="sheet"] { grid-template-columns:minmax(0,1fr); gap:24px; }
+}
+@media (forced-colors:active) {
+  [data-mtu-clean] [data-mtu-part="buy"] { border:2px solid ButtonText; }
+}
+
+/* Mexico desktop. Keep the site's two columns, native scroller and action states. */
+[data-mtu-clean] [data-mtu-part="mx-minimum"] { max-width:100%; box-sizing:border-box; }
+[data-mtu-clean] [data-mtu-part="mx-minimum"] > span[data-type="0"] {
+  font:600 16px/1.45 system-ui,sans-serif !important; color:#20201f !important; white-space:normal;
+}
+[data-mtu-clean] [data-mtu-part="mx-discount"] > span[aria-hidden="true"] {
+  color:#555552 !important; font-weight:400 !important;
+}
+[data-mtu-clean] [data-mtu-part="mx-discount"] { border-color:#d5d4cf !important; }
+[data-mtu-clean] [data-mtu-part="mx-title"],
+[data-mtu-clean] [data-mtu-part="mx-title"] > span[aria-label] {
+  font:700 clamp(22px,1.85vw,28px)/1.17 system-ui,sans-serif !important;
+  letter-spacing:-.02em; color:#20201f !important; white-space:normal !important;
+  max-height:none !important; -webkit-line-clamp:unset !important; overflow:visible !important;
+}
+[data-mtu-clean] [data-mtu-part="mx-title"] { margin-block:4px !important; }
+[data-mtu-clean] [data-mtu-part="mx-title"] > span[aria-label] {
+  display:block !important; margin-top:4px;
+}
+[data-mtu-clean] [data-mtu-part="mx-price-row"] {
+  row-gap:4px; padding-block:4px; border-block:1px solid #e6e5e1;
+}
+[data-mtu-clean] [data-mtu-part="mx-price"] > span[aria-hidden="true"][data-type="0"] {
+  font:700 clamp(28px,2.45vw,34px)/1.2 system-ui,sans-serif !important;
+  color:#20201f !important; letter-spacing:-.025em;
+}
+[data-mtu-clean] [data-mtu-part="mx-options"],
+[data-mtu-clean] [data-mtu-part="mx-options"] > [style*="--activity-border-color"] {
+  --activity-border-color:#d7d7d2 !important;
+  --activity-banner-layer-color:#43433f !important;
+}
+[data-mtu-clean] [data-mtu-part="mx-options"] > [style*="background-color"]:has(> [role="button"][tabindex="0"]) {
+  background-color:#43433f !important;
+}
+[data-mtu-clean] [data-mtu-part^="mx-buy"]:not([aria-disabled="true"],[disabled]) {
+  --clearance-btn-normal:#20201f !important;
+  --clearance-btn-clicked:#000 !important;
+  --clearance-btn-hover:#393936 !important;
+}
+[data-mtu-clean] [data-mtu-part="mx-shipping"] { font-weight:600; margin-block:4px; }
+
+/* Desktop. The header is a sibling of the verified product. */
+#mainHeader:has(~ [role="main"][data-mtu-clean]) [role="region"]:has(+ [role="navigation"]) {
+  & [data-mtu-part="hide"], & [data-mtu-part="hide"] + span:empty { display:none !important; }
+}
+
+/* Preserve the measured carousel width and the native previous/next targets.
+   Give the thumbnail controls their own row when all of them fit. */
+@media (min-width:1100px) {
+  [data-mtu-clean] [data-mtu-part="mx-gallery"] {
+    margin-inline:auto !important;
+    width:calc(100% - 70px) !important;
+    display:flex !important;
+    flex-direction:column !important;
+    height:auto !important;
+    padding:0 !important;
+    position:relative;
+    & > div[style*="direction"] {
+      position:relative !important; width:100% !important; margin:0 !important;
+      left:auto !important; right:auto !important; top:auto !important;
+      border-radius:12px;
+    }
+    & > div:has(> [role="radiogroup"]) {
+      position:relative !important; inset:auto !important; z-index:1; order:1; width:100% !important; height:auto !important;
+      max-height:none !important; padding:0 !important; margin:12px 0 0 !important;
+      overflow:visible !important;
+    }
+    & [role="radiogroup"] {
+      width:100% !important; height:auto !important; display:grid !important;
+      grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:8px;
+      margin:0 !important; padding:0 !important;
+    }
+    & [role="radio"][data-index] {
+      margin:0 !important; width:100% !important; border-radius:8px;
+      outline-offset:2px;
+    }
+    & [role="radio"][data-index]::after { border-radius:8px; }
+    & [role="radio"][aria-checked="true"] { outline:2px solid #20201f; }
+    & [role="radio"]:focus-visible { outline:3px solid #164bac; }
+  }
+}
+
+[data-mtu-clean] [data-mtu-part="mx-panel"] {
+  --mtu-ink:#20201f;
+  --mtu-line:#e6e5e1;
+  & [data-mtu-part="mx-title"] {
+    margin:0 !important;
+    font-size:clamp(26px,2vw,32px) !important;
+    line-height:1.12 !important;
+    & > span[aria-label] { font:inherit !important; letter-spacing:-.028em; }
+    &:has(> [data-mtu-title-toggle][aria-expanded="false"]:not([hidden])) > span[aria-label] {
+      display:-webkit-box !important; -webkit-box-orient:vertical !important;
+      -webkit-line-clamp:2 !important; overflow:hidden !important;
+    }
+    & > [data-mtu-title-toggle]:not([hidden]) {
+      display:block; color:var(--mtu-ink); background:none; border:0; cursor:pointer;
+      padding:4px 0; margin:2px 0 0; text-decoration:underline; text-underline-offset:3px;
+      font:400 15px/1.4 system-ui,sans-serif;
+    }
+  }
+  & :is([role="button"],[role="radio"],[data-mtu-title-toggle]):focus-visible {
+    outline:3px solid #164bac !important; outline-offset:2px;
+  }
+  & > div:has(> [data-mtu-part="mx-price-row"]) { margin:8px 0 0 !important; }
+  & [data-mtu-part="mx-price-row"] {
+    flex-wrap:wrap !important; align-items:center !important;
+    padding:4px 0 !important; gap:4px 8px !important; border:0 !important;
+    & > [translate="no"] { margin:0 !important; }
+    & > [data-mtu-part="mx-price"] { order:-1; }
+    & > [data-mtu-part="mx-price"] > span[aria-hidden="true"][data-type="0"] {
+      font-size:clamp(32px,2.5vw,38px) !important;
+      font-weight:750 !important; letter-spacing:-.035em;
+    }
+    & > [data-mtu-part="mx-deadline"] {
+      & > span[data-type="0"] { font:600 14px/1.5 system-ui,sans-serif !important; color:var(--mtu-ink) !important; }
+      & > span[aria-hidden="true"][data-type="100"] { display:none !important; }
+    }
+    & > [data-mtu-part="mx-timer"] {
+      & > span[data-type="0"] { color:var(--mtu-ink) !important; }
+      & > [data-type="700"] { background:#474744 !important; }
+      & > span:empty { border-color:var(--mtu-line) !important; }
+    }
+    & > [data-mtu-part="mx-stock"] {
+      background:#37473e !important; border-color:#37473e !important;
+    }
+  }
+  & [data-mtu-part="mx-minimum"] {
+    padding:4px 0 !important; margin:0 !important;
+    border:0; background:white; color:var(--mtu-ink) !important;
+    & > span[data-type="0"] { margin-inline-start:4px; }
+  }
+  & [data-mtu-part="mx-options"] {
+    --activity-border-color:transparent !important;
+    --activity-banner-layer-color:transparent !important;
+    margin-top:8px !important; border-block:1px solid var(--mtu-line) !important;
+    border-radius:0 !important; padding-block:8px !important;
+    & > [style*="--activity-border-color"] {
+      --activity-border-color:transparent !important;
+      border:0 !important; padding:8px 0 0 !important;
+    }
+    & > [style*="background-color"]:has(> [role="button"]) {
+      background:#454541 !important; border-radius:6px;
+    }
+    & [role="radio"] {
+      min-height:36px; border-radius:8px !important; font-size:15px;
+    }
+    & [role="radio"][aria-checked="true"] { outline:2px solid var(--mtu-ink); outline-offset:1px; }
+  }
+  & > div:has([data-mtu-part^="mx-buy"]) {
+    margin-block:12px !important;
+    & div:has([data-mtu-part^="mx-buy"]):not([data-mtu-part="mx-sku-row"] *) {
+      width:100% !important; max-width:100% !important;
+    }
+    & [data-mtu-part^="mx-buy"] { width:100% !important; max-width:100% !important; }
+  }
+  & [data-mtu-part="mx-shipping"] { margin:2px 0 !important; }
+}
+
+/* Only flatten non-interactive wrappers in the verified delivery module.
+   Reading and tab order follow the visible sequence in supporting Chrome. */
+@supports (reading-flow:flex-visual) {
+  @media (min-width:1000px) {
+    [data-mtu-clean] [data-mtu-part="mx-panel"]:has(> div [data-mtu-part^="mx-buy"]):has(> [data-mtu-part="mx-options"] ~ [data-id="module"] > div > div > div > [data-mtu-part="mx-minimum"]):has(> [data-id="module"] > div > [data-mtu-part="mx-shipping"]) {
+      display:grid !important; grid-template-columns:repeat(3,minmax(0,1fr)); reading-flow:grid-rows;
+      & > *, & > [data-id="module"] > *, & > [data-id="module"] > div > *,
+      & > [data-id="module"] > div > div > div { grid-column:1 / -1; min-width:0; }
+      & > [data-id="module"] > div > [role="button"]:has(> [data-mtu-icon="shipping"]),
+      & > [data-id="module"] > div > div > [role="button"]:has(> [data-mtu-icon="delivery"]),
+      & > [data-id="module"] > div > div > div:has(> [data-mtu-part="mx-minimum"]) {
+        grid-column:auto; order:1 !important; margin:8px 0 !important;
+        display:flex !important; justify-content:flex-start; align-items:center;
+        flex-direction:column; text-align:center; gap:5px; padding:4px 8px !important;
+      }
+      & [data-mtu-part="mx-minimum"] { display:flex !important; flex-direction:column; align-items:center; gap:4px; }
+      & [data-mtu-part="mx-minimum"] > span[data-type="0"] { font-size:14px !important; }
+      & [data-mtu-icon] { margin:0; }
+      /* Empty clearfix pseudo-elements would consume the first grid cell. */
+      &::before, &::after, & > [data-id="module"]::before, & > [data-id="module"]::after,
+      & > [data-id="module"] > div::before, & > [data-id="module"] > div::after,
+      & > [data-id="module"] > div > div::before, & > [data-id="module"] > div > div::after {
+        grid-column:1 / -1;
+      }
+      & > [data-id="module"] > div > [role="button"]:has(> [data-mtu-icon="shipping"]) { grid-column:1; }
+      & > [data-id="module"] > div > div > [role="button"]:has(> [data-mtu-icon="delivery"]) { grid-column:2; }
+      & > [data-id="module"] > div > div > div:has(> [data-mtu-part="mx-minimum"]) { grid-column:3; }
+      & [role="button"]:has(> [data-mtu-icon]) {
+        justify-content:flex-start !important; align-self:stretch; width:100%;
+        text-align:center !important; margin-inline:0 !important;
+      }
+      & [role="button"]:has(> [data-mtu-icon]) [style*="text-align"] { text-align:center !important; }
+      & [role="button"]:has(> [data-mtu-icon]) > :is(svg:not([data-mtu-icon]),img[alt=""]),
+      & [role="button"]:has(> [data-mtu-icon="minimum"]) + svg { display:none !important; }
+      & > [data-mtu-part="mx-options"] { order:2; border-block-start:1px solid var(--mtu-line) !important; }
+      & > [data-mtu-part="mx-options"] ~ div { order:4; }
+      & > [data-id="module"], & > [data-id="module"] > div:has(> [data-mtu-part="mx-shipping"]),
+      & > [data-id="module"] > div > div:has(> div > [data-mtu-part="mx-minimum"]) {
+        display:contents !important;
+      }
+      & > [data-id="module"] > * { order:5; }
+      & > [data-id="module"] > div > [data-mtu-part="mx-shipping"],
+      & > [data-id="module"] > div > div:has(> div > [data-mtu-part="mx-minimum"]) > * {
+        order:3; margin-block:2px !important;
+      }
+      & > [data-id="module"] > div > div > div:has(> [data-mtu-part="mx-minimum"]) {
+        order:1 !important; margin-inline-start:0 !important;
+      }
+    }
+  }
+}
+
+/* Flat catalog surfaces. Keep native action text and translations. */
+#mainHeader:has(~ [role="main"][data-mtu-clean]) {
+  & #searchBar { background:#f5f5f3 !important; border:0 !important; border-radius:28px !important; }
+  & #searchBar:focus-within { outline:2px solid #20201f; }
+  & #searchInput { background:transparent !important; }
+}
+[data-mtu-clean] {
+  & [data-mtu-part="mtu-card"] {
+    background:white; box-shadow:none !important;
+    & h3 { font:500 15px/1.45 system-ui,sans-serif; color:#353533; }
+    & [data-type="price"] { color:#20201f !important; font-weight:700; }
+    & [data-mtu-part="mtu-banner"] { color:#555552 !important; background:none !important; }
+  }
+  & [data-mtu-part^="mx-buy"]:not([aria-disabled="true"],[disabled]) {
+    background-color:#20201f !important; color:white !important;
+    border-radius:28px !important; min-height:52px;
+    &:hover { background-color:#393936 !important; }
+    &:active { background-color:#111 !important; }
+  }
+  & [data-mtu-part="mx-timer"] [data-type="700"] * { background-color:transparent !important; }
+  & [data-mtu-icon] {
+    flex:none; display:inline-block; vertical-align:middle; width:25px; height:25px;
+    fill:none; stroke:#20201f; stroke-width:1.6px; stroke-linecap:round;
+    stroke-linejoin:round; margin-inline-end:6px; pointer-events:none;
+  }
+  & [data-mtu-part="mtu-icons"] [role="button"]:has(> [data-mtu-icon]) {
+    height:auto !important; white-space:normal !important;
+    min-width:0; overflow-wrap:anywhere; cursor:pointer;
+  }
+}
+
+/* The benefits strip is separate from the navigation and search controls. */
+#main_scale:has(> [role="main"][data-mtu-clean]) {
+  & #mainHeader [role="region"]:has(+ [role="navigation"]):not(:has(input,select,form,[role="alert"],[role="dialog"],#searchBar)),
+  & #mainStickyBenefitBar:not(:has(input,select,form,[role="alert"],[role="dialog"])) {
+    display:none !important;
+  }
+  & #mainHeader:has(> div[style*="fixed"] [role="region"] + [role="navigation"]):has(#searchBar):not(:has([role="dialog"],[role="alert"])) {
+    height:65px !important;
+  }
+}
+[data-mtu-clean] [data-mtu-part="mx-panel"] {
+  & [data-mtu-part="mx-price-row"] {
+    margin:0 !important; background:white !important;
+    & > [data-mtu-details] {
+      flex:0 0 100%; display:flex; align-items:center; justify-content:space-between;
+      background:none; color:#353533; border:0; border-bottom:1px solid #e6e5e1;
+      padding:8px 0; font:500 14px/1.5 system-ui,sans-serif; cursor:pointer; text-align:start;
+    }
+    & > [data-mtu-details]::after { content:"+"; font-size:18px; }
+    & > [data-mtu-part="mx-detail"] { margin:0 !important; }
+    & > [data-mtu-details][aria-expanded="true"]::after { content:"−"; }
+    & > [data-mtu-details]:focus-visible { outline:2px solid #164bac; outline-offset:-2px; }
+    &:has(> [data-mtu-details]) { reading-flow:flex-visual; }
+    & > [data-mtu-details] { order:1; }
+    &:has(> [data-mtu-details][aria-expanded="true"]) > :is(
+      [data-mtu-part="mx-detail"], [data-mtu-part="mx-deadline"],
+      [data-mtu-part="mx-timer"], [data-mtu-part="mx-discount"]
+    ) { order:2; }
+    &:has(> [data-mtu-details][aria-expanded="false"]) > :is(
+      [data-mtu-part="mx-detail"], [data-mtu-part="mx-deadline"],
+      [data-mtu-part="mx-timer"], [data-mtu-part="mx-discount"]
+    ) { display:none !important; }
+  }
+  & [data-mtu-part="mx-options"] {
+    background:white !important; border-inline:0 !important;
+    & > div[style*="--activity-border-color"] { background:white !important; }
+  }
+  & [data-id="button"]:has(> [data-mtu-part^="mx-buy"]) {
+    background:none !important; border:0 !important; box-shadow:none !important;
+    & > [data-mtu-part^="mx-buy"]:not([disabled],[aria-disabled="true"],[aria-busy="true"]) {
+      background:#20201f !important; border:0 !important; border-radius:10px !important;
+      box-shadow:none !important; color:white !important;
+      &:hover { background:#393936 !important; }
+      &:active { background:black !important; }
+      & :is(span,div):not([role],[aria-live]) {
+        background:none !important; color:white !important;
+        text-shadow:none !important; box-shadow:none !important;
+      }
+    }
+  }
+}
+
+/* Keep the native delivery and merchant targets, including their accessible
+   text and click handlers. Collapse only after the glyph has been attached. */
+#mainHeader [role="navigation"] [data-mtu-part^="mx-nav-"]:has(> [data-mtu-glyph]),
+[data-mtu-clean] [data-mtu-part="mx-panel"]
+:is([data-mtu-part="mx-fast"],[data-mtu-part="mx-seller"]):has(> [data-mtu-glyph]) {
+  display:inline-flex !important; align-items:center !important; justify-content:center !important;
+  vertical-align:middle !important; position:relative !important;
+  flex:0 0 32px !important; width:32px !important; height:32px !important;
+  min-width:32px !important; max-width:32px !important;
+  font-size:0 !important; line-height:0 !important; letter-spacing:0 !important;
+  padding:0 !important; border:0 !important; border-radius:6px !important;
+  box-shadow:none !important; background:none !important; text-decoration:none !important;
+  color:#20201f !important;
+  & > :not([data-mtu-glyph]) {
+    position:absolute !important; width:1px !important; height:1px !important;
+    clip-path:inset(50%) !important; overflow:hidden !important; white-space:nowrap !important;
+  }
+  &::before, &::after { content:none !important; }
+  & > [data-mtu-glyph] {
+    display:block !important; width:21px !important; height:21px !important;
+    pointer-events:none; stroke:currentColor !important; fill:none !important;
+    stroke-linecap:round; stroke-linejoin:round; stroke-width:1.8;
+  }
+  &:hover, &:focus-visible { background:#f1f1ef !important; }
+  &:focus-visible { outline:2px solid #164bac !important; outline-offset:1px; }
+}
+[data-mtu-tooltip][role="tooltip"] {
+  position:fixed !important; z-index:2147483647 !important; pointer-events:none !important;
+  background:#20201f !important; color:white !important; border-radius:6px;
+  padding:8px 12px; max-width:min(320px,100vw - 16px); box-sizing:border-box;
+  font:500 14px/1.45 system-ui,sans-serif !important; overflow-wrap:anywhere;
+}
+[data-mtu-clean] [data-mtu-part="mx-options"]:has(> [data-mtu-part="hide"]) {
+  --activity-banner-layer-color:transparent !important;
+  --activity-border-color:transparent !important;
+  background:none !important; padding-top:0 !important;
+  & > [data-mtu-part="hide"] { display:none !important; }
+  & > div:has(#selectCount) { border-block-start:0 !important; }
+}
+
+/* Keep quantity, stock, live validation and the plain native add action. */
+[data-mtu-clean] [data-mtu-part="mx-panel"] {
+  & [data-mtu-part="mx-extra-buy"],
+  & [data-id="button"]:has(> [data-mtu-part="mx-extra-buy"]:only-child) {
+    display:none !important;
+  }
+  & > div:has([data-mtu-part="mx-extra-buy"]):not(:has(#selectCount,input,select,[role="alert"],[data-mtu-part^="mx-buy"])) {
+    margin-block:0 !important; padding-block:0 !important; min-height:0 !important;
+  }
+}
+
+/* Compact SKU: let the action give up width before squeezing quantity. */
+[data-mtu-clean] [data-mtu-part="mx-panel"] {
+  & :is(label[for="selectCount"], :is(span,div,label):has(+ #selectCount), [data-mtu-part="mx-sku-row"] :is(span,label):has(+ div #selectCount)) {
+    flex:none !important; white-space:nowrap !important; word-break:normal !important;
+    min-inline-size:max-content !important;
+  }
+  & [data-mtu-part="mx-sku-row"] {
+    display:flex !important; flex-wrap:wrap !important; align-items:flex-end !important;
+    gap:12px !important; height:auto !important; max-width:100% !important;
+    & > :has(#selectCount) {
+      flex:0 1 156px !important; min-width:min(156px,100%) !important;
+      width:auto !important; box-sizing:border-box !important;
+    }
+    & div:has(> #selectCount):not(:has(> img, > select:not(#selectCount))) {
+      display:flex !important; align-items:center !important; gap:8px !important;
+      min-height:52px; width:auto !important;
+    }
+    & > :is(button,[role="button"],[data-id="button"],:has([data-mtu-part^="mx-buy"])):not(:has(#selectCount)) {
+      flex:1 1 180px !important; width:auto !important; max-width:100% !important;
+      margin:0 !important; min-width:0 !important; box-sizing:border-box !important;
+    }
+    & [data-id="button"] > [data-mtu-part^="mx-buy"] {
+      width:100% !important; box-sizing:border-box !important;
+    }
+  }
+}
+#mainHeader [role="navigation"] [data-mtu-part^="mx-nav-"]:has(> [data-mtu-glyph]) {
+  flex-basis:40px !important; width:40px !important; height:40px !important;
+  min-width:40px !important; max-width:40px !important; margin-inline:2px !important;
+}
+
+/* Keep Temu's five SVG pairs, including the fractional fill of the last star. */
+[data-mtu-clean] :is(#reviewContent,#goodsDetail):has(> div:first-child > :is([data-mtu-reviews],[data-mtu-product-details])) {
+  font:16px/1.5 system-ui,sans-serif;
+  color:#20201f; border-top:1px solid #e6e5e1; margin-block:24px;
+  & > div:first-child {
+    display:flex !important; align-items:center; flex-wrap:wrap; gap:12px;
+    height:auto !important; padding-block:16px;
+    & > div:has(> [role="link"]) {
+      display:flex !important; align-items:center; flex-wrap:wrap; gap:12px;
+      height:auto !important; font:600 16px/1.4 system-ui,sans-serif;
+      & > div:empty { display:none; }
+      & > [role="link"] {
+        display:inline-flex !important; align-items:center; gap:8px; margin:0 !important;
+        width:auto !important; height:auto !important;
+        & > span { font:700 28px/1.2 system-ui,sans-serif !important; margin:0 !important; }
+        & > div[aria-hidden="true"] {
+          --mtu-star:clamp(24px,2.3vw,32px);
+          line-height:1 !important; width:auto !important; height:auto !important;
+          & > div { display:flex; gap:2px; width:auto !important; height:auto !important; }
+          & > div > div, & svg {
+            width:var(--mtu-star) !important; height:var(--mtu-star) !important;
+            flex:none; display:block;
+          }
+          & > div > div { position:relative; }
+          & > div > div > div {
+            position:absolute; inset:0 auto auto 0; height:100% !important; overflow:hidden;
+          }
+        }
+      }
+    }
+    &:has(> :is([data-mtu-reviews],[data-mtu-product-details])[aria-expanded="false"]) ~ * { display:none !important; }
+  }
+  & :is([data-mtu-reviews],[data-mtu-product-details]) {
+    display:inline-flex; align-items:center; gap:12px; min-height:40px;
+    margin-inline-start:auto; border:0; border-radius:8px; padding:8px 12px;
+    font:600 14px/1.4 system-ui,sans-serif; color:#20201f; background:transparent; cursor:pointer;
+    &::after {
+      content:""; width:7px; height:7px; border:solid currentColor;
+      border-width:0 1.6px 1.6px 0; transform:translateY(-2px) rotate(45deg);
+    }
+    &[aria-expanded="true"]::after { transform:translateY(2px) rotate(225deg); }
+    &:hover { background:#f5f5f3; }
+    &:focus-visible { outline:2px solid #164bac; outline-offset:2px; }
+  }
+  &:is(#goodsDetail) > div:first-child {
+    justify-content:flex-start !important;
+    & > :first-child { font:600 18px/1.4 system-ui,sans-serif !important; }
+    & > div:not(:first-child) { flex-wrap:wrap; max-width:100%; }
+  }
+  &:is(#goodsDetail) > div[style*="linear-gradient"] {
+    background:#f7f7f5 !important; border-radius:8px !important;
+  }
+  &:is(#reviewContent) > div > [role="button"]:has(section) {
+    padding-block:20px !important; border-top:1px solid #e6e5e1;
+    background:transparent; box-shadow:none;
+    & [role="text"] { color:#555552; font-size:14px; }
+    & section { margin-top:8px; }
+    & section > div { font:400 16px/1.55 system-ui,sans-serif !important; overflow-wrap:anywhere; }
+  }
+  &:is(#reviewContent) > div:last-child[role="button"] { border-radius:8px !important; margin-block:12px; }
+}
+
+/* Home: the header and the products. Every other block goes, whatever the
+   campaign, unless it holds an alert, a dialog or a form. */
+#main_scale:has(> [role="main"][data-mtu-clean] #home_recommend_list[data-mtu-part="mtu-explore"]) {
+  @media (max-width:768px) {
+    & #mainHeader:has(> div[style*="fixed"] [role="region"] + [role="navigation"]):has(#searchBar):not(:has([role="dialog"],[role="alert"])) {
+      height:119px !important;
+    }
+  }
+  & #mainHeader, & #mainHeader > div:has([role="navigation"]),
+  & #mainHeader div:has(> [role="region"] + [role="navigation"]) {
+    background:#fff !important;
+  }
+  & #mainHeader [role="navigation"]:has(#searchBar) {
+    background:#fff !important; border-bottom:1px solid #e6e5e1; border-top-color:transparent !important; color:#20201f !important;
+    & :is(div,span,a,svg):not(#searchBar *,[role="menu"] *,[role="dialog"] *,[role="alert"] *) {
+      color:#20201f !important;
+    }
+    & svg:not([data-mtu-glyph],#searchBar *,[role="menu"] *,[role="dialog"] *,[fill="none"],[fill="#fb7701"],[fill="#ffffff" i]) {
+      fill:currentColor !important;
+    }
+  }
+  & > [role="main"] {
+    height:auto !important; background:#fff !important;
+    & > :not(:has(#home_recommend_list,[role="alert"],[role="dialog"],[role="alertdialog"],dialog,form,input,select,textarea,#searchBar),#home_recommend_list,[role="alert"],[role="dialog"],[role="alertdialog"],dialog,form,input,select,textarea,#searchBar),
+    & > * > :not(:has(#home_recommend_list,[role="alert"],[role="dialog"],[role="alertdialog"],dialog,form,input,select,textarea,#searchBar),#home_recommend_list,[role="alert"],[role="dialog"],[role="alertdialog"],dialog,form,input,select,textarea,#searchBar),
+    & > * > * > :not(:has(#home_recommend_list,[role="alert"],[role="dialog"],[role="alertdialog"],dialog,form,input,select,textarea,#searchBar),#home_recommend_list,[role="alert"],[role="dialog"],[role="alertdialog"],dialog,form,input,select,textarea,#searchBar) { display:none !important; }
+    & > div:has(#home_recommend_list) { margin-top:24px !important; }
+    & #home_recommend_list [role="region"] > div:has(> div:only-child > [role="group"][data-mtu-part="hide"]:only-child) { display:none !important; }
+  }
+  & > footer { display:none !important; }
+}
+
+/* A strip with a useful condition keeps its text, without the campaign look. */
+[data-mtu-clean] [data-mtu-part="mtu-flat"] {
+  background:none !important; color:#555552 !important; max-height:none !important;
+  &, & * { background-color:transparent !important; background-image:none !important; color:#555552 !important; }
+  & img[aria-hidden="true"], & span[style*="mask"] { display:none !important; }
+  & svg { fill:currentColor !important; }
+}
+/* Coupon wheel. Temu mounts it next to the page, not inside it. */
+:root:has([data-mtu-clean]) :is([data-pc-download-benefit-modal] > [role="button"],[role="button"][style*="--coupon-float"]) { display:none !important; }
+/* Floating shortcuts for messages, feedback and back to top. An open chat stays. */
+:root:has([data-mtu-clean]) #mainToolbar[role="toolbar"]:not(:has(#bg-chat-popup-container:not(:empty))) { display:none !important; }
+[data-mtu-clean] [data-mtu-part="mx-panel"] {
+  & [data-mtu-part="mx-shipping"], & [data-mtu-part="mx-shipping"] :is(h2,div,span) { color:#20201f !important; }
+  & [role="button"]:has(> [data-mtu-icon]) > :is(svg:not([data-mtu-icon]),img[alt=""]) { display:none !important; }
+  & [data-mtu-part^="mx-buy"] svg { fill:currentColor !important; }
+  /* Temu draws a second rounded outline inside its button. */
+  & [data-mtu-part^="mx-buy"] > span:empty { display:none !important; }
+  & [data-id="button"]:has(> [data-mtu-part="mx-extra-buy"]) { display:none !important; }
+  /* The native action without its slogan. The button and its accessible name stay. */
+  & [data-mtu-part="mx-buy-now"] {
+    display:flex !important; align-items:center; justify-content:center;
+    & > * { display:none !important; }
+    &::after { font:600 16px/1.3 system-ui,sans-serif; content:"Buy now"; }
+    &:lang(es)::after { content:"Comprar ahora"; }
+    &:lang(pt)::after { content:"Comprar agora"; }
+    &:lang(fr)::after { content:"Acheter maintenant"; }
+    &:lang(de)::after { content:"Jetzt kaufen"; }
+    &:lang(it)::after { content:"Acquista ora"; }
+  }
+}
+
+/* The purchase panel is absolutely placed and up to one screen tall. With reviews
+   and details folded, its column must still reserve that height above the footer. */
+[data-mtu-clean] #leftContent:has([data-mtu-part="mx-panel"]) { min-height:100vh !important; }
+
+/* Any wording, one look. Inline campaign colors turn neutral outside the price,
+   the purchase buttons, alerts and the variant choices, which keep their state. */
+[data-mtu-clean] [data-mtu-part="mx-panel"] {
+  & :is(div,span,h2,em,p)[style*="color"]:not(#goods_price *,[data-id="button"] *,[data-mtu-part="mtu-flat"],[data-mtu-part="mtu-flat"] *,[role="radio"] *,[role="alert"],[role="alert"] *) {
+    color:#20201f !important;
+  }
+  & :is(h1,[data-id="module"]) :is(div,span)[style*="background"]:not([role="alert"] *),
+  & [data-mtu-part="mx-options"] > div[style*="background"] { background-color:transparent !important; background-image:none !important; }
+  & :is(h1,[data-id="module"]) span[style*="mask"] { background-color:#20201f !important; }
+  & [data-id="module"] svg:not([data-mtu-icon],[data-mtu-part^="mx-buy"] *) { color:#20201f !important; fill:currentColor !important; }
+  & [data-id="module"] img[aria-hidden="true"] { filter:grayscale(1); }
+  & [data-mtu-part="mtu-chip"] {
+    background:none !important; border:0 !important; padding:0 !important; margin-inline-end:12px !important;
+    & > img, & > svg, & > span[aria-hidden="true"] { display:none !important; }
+    & > span { font:400 13px/1.5 system-ui,sans-serif !important; letter-spacing:0; color:#555552 !important; padding:0 !important; }
+  }
+  /* With the strip gone the name moved up and its share button hid under the header. */
+  & > div:has(> div > h1), & > div:has(> h1) { margin-block-start:12px !important; }
+  /* Orange flame beside a popular variant. */
+  & [role="radio"] span[aria-hidden="true"]:has(> svg[style*="fill:#FB7701" i]:only-child) { display:none !important; }
+  /* The hidden campaign strip was absolutely placed over this empty spacer. */
+  & [data-mtu-part="mx-options"]:has(> [data-mtu-part="hide"]) > div:has(#selectCount) > div:empty:first-child { display:none !important; }
+  & > div:has(> [data-mtu-part="mx-price-row"] > [data-mtu-details]) + [data-mtu-part="mx-options"] { border-block-start:0 !important; }
+  /* Temu's own white button is the secondary one, while there is a main one. */
+  &:has([data-mtu-part^="mx-buy"]:not(:is([style*="background-color: rgb(255, 255, 255)"],[style*="background-color:#fff" i]))) [data-id="button"] > [data-mtu-part^="mx-buy"]:is([style*="background-color: rgb(255, 255, 255)"],[style*="background-color:#fff" i]):not([disabled],[aria-disabled="true"],[aria-busy="true"]) {
+    background:white !important; border:1px solid #20201f !important; color:#20201f !important;
+    &:hover, &:active { background:#f1f1ef !important; }
+    & :is(span,div):not([role],[aria-live]) { color:#20201f !important; }
+  }
+}
+
+/* Product cards in search, category and home lists: photo, name, price, rating. */
+[data-mtu-clean] [data-mtu-part="mtu-card"] {
+  & h2 { font:500 15px/1.45 system-ui,sans-serif; color:#353533; }
+  & [data-tooltip^="goodsImage-"] { border-radius:8px; overflow:hidden; }
+  & :is(div,span)[style*="color"]:not([data-type="price"],[data-type="price"] *,[data-type="goodsCart"] *,[data-tooltip^="goodsImage-"] *,[role="alert"],[role="alert"] *) { color:#555552 !important; }
+  & [data-type="price"], & [data-type="price"] * { color:#20201f !important; background:none !important; font-weight:700 !important; }
+  & [data-contrast-skip="true"] [style*="background"] { background:none !important; }
+  & [data-tag-text] img { filter:grayscale(1); }
+  & [data-mtu-part="mtu-tag"] { opacity:1 !important; transform:none !important; transition:none !important; }
+  & [data-mtu-part="mtu-tag"] ~ [data-mtu-part="mtu-tag"] { display:none !important; }
+  /* A closable shortcut to another category, drawn over the product photo. */
+  & [data-tooltip^="goodsImage-"] [role="button"]:has(> [role="button"]) { display:none !important; }
+  /* Current price first, then the reference in gray. */
+  & [data-type="frontMarketPrice"], & [data-type="frontMarketPrice"] * { color:#767672 !important; }
+  & div:has(> [data-type="frontMarketPrice"]):has(> div > [data-type="price"]) {
+    display:flex !important; flex-direction:row !important; justify-content:flex-start !important; align-items:baseline; gap:6px;
+    & > :has(> [data-type="price"]) { order:0 !important; margin:0 !important; }
+    & > [data-type="priceText"] { order:1 !important; }
+    & > [data-type="frontMarketPrice"] { order:2 !important; }
+  }
+  /* The stars already state the rating. The number of reviews stays. */
+  & div:has([role="img"][aria-label]) + [data-type="commentBenefit"] > div { display:none !important; }
+  /* Rows left empty by a hidden decoration. */
+  & [data-active]:has(> [data-tag-text][data-mtu-part="hide"]):not(:has(> :not([data-mtu-part="hide"]))),
+  & [data-tooltip^="goodContainer-"] > div:has(> div:only-child > [data-contrast-skip][data-mtu-part="hide"]):not(:has(> div > :not([data-mtu-part="hide"]))),
+  & [data-tooltip^="goodContainer-"] > div:has(> div:only-child[style*="animation"] [data-contrast-skip][data-mtu-part="hide"]):not(:has([data-contrast-skip]:not([data-mtu-part="hide"]),a,button,[role="button"])) { display:none !important; }
+}
+/* The native "show more" action below the results. */
+[data-mtu-clean] [role="region"] > [role="link"]:only-child > [role="button"][aria-label] {
+  background:#20201f !important; color:white !important; border-radius:10px !important;
+  & > span:empty { background:none !important; border:0 !important; }
+}
+/* A hidden ad must not leave a hole in the grid. */
+[data-mtu-clean] [role="region"] > div:has(> div:only-child > [role="group"][data-mtu-part="hide"]:only-child) { display:none !important; }
+
+/* In a narrow window the list header wraps into two rows. Keep the filters below it. */
+@media (max-width:768px) {
+  #main_scale:has(> [role="main"][data-mtu-clean] [data-mtu-part="mtu-card"]) #mainHeader:has(> div[style*="fixed"] [role="region"] + [role="navigation"]):has(#searchBar):not(:has([role="dialog"],[role="alert"])) {
+    height:119px !important;
+  }
+}
+
+/* Cart sidebar. Presentation only: no node is marked, moved or read here, so
+   amounts, selection, quantity and actions remain the store's own. */
+:root:has([data-mtu-clean]) #mainSidebar {
+  font-family:system-ui,sans-serif;
+  & > div { background:white !important; border-inline-start:1px solid #e6e5e1; }
+  & > div > div { scrollbar-width:thin; scrollbar-color:#d5d4d0 transparent; }
+  /* Seasonal header: the native cart icon, count and word, without the artwork. */
+  & > div > [role="button"]:first-child > div[style*="background"] {
+    background:none !important;
+    & > img { visibility:hidden !important; }
+    & div { color:#20201f !important; font-weight:600 !important; }
+    & svg { fill:#20201f !important; color:#20201f !important; }
+  }
+  & [role="group"][aria-label] div[aria-hidden="true"][style*="color"],
+  & [role="group"][aria-label] div[aria-hidden="true"][style*="color"] div { color:#20201f !important; font-weight:700 !important; }
+  & div:has(> [role="group"] > div [aria-hidden="true"]) + div:not(:has(#SidebarCheckout)) {
+    /* Shipping progress and thresholds stay readable, without the band. */
+    background:none !important; margin-block-end:8px !important;
+    &::after { display:none !important; }
+    & > div { min-height:0 !important; padding:8px 4px !important; justify-content:center !important; }
+    & span, & div { color:#555552 !important; }
+    & span[style*="mask"] { background-color:#555552 !important; }
+    & div[style*="background-image"], & img { filter:grayscale(1); }
+  }
+  & div:has(> #SidebarCheckout) > [role="button"] {
+    height:auto !important; min-height:44px !important; padding:8px !important; border-radius:10px !important;
+    & > span:empty { border-radius:10px !important; }
+    /* The minimum is a condition of the order. Never cut it short. */
+    & :is(span,div):not(:empty) {
+      white-space:normal !important; overflow:visible !important; text-overflow:clip !important;
+      -webkit-line-clamp:unset !important; max-height:none !important; line-height:1.4 !important;
+    }
+  }
+  & #SidebarCheckout:not([disabled],[aria-disabled="true"],[aria-busy="true"]) {
+    background:#20201f !important;
+    & > span:empty { background:#20201f !important; border:0 !important; }
+    & :is(span,div):not(:empty) { color:white !important; background:none !important; }
+  }
+  & div:has(> #SidebarCheckout) > [role="button"]:not(#SidebarCheckout) > span:empty { border:1px solid #c9c8c4 !important; }
+  /* Each product: photo, stock, price and quantity. */
+  & [data-tooltip^="layout-sidebarlist-"] { border-radius:8px; overflow:hidden; }
+  & [data-tooltip^="layout-sidebarlist-"] ~ div div[style*="background"]:has([role="group"][aria-label]) {
+    background:rgb(255 255 255 / 92%) !important; border:0 !important; border-radius:6px !important;
+    & span, & div { color:#20201f !important; }
+    & span[style*="mask"] { background-color:#555552 !important; }
+  }
+  & div:has(> [data-tooltip^="layout-sidebarlist-"]) + div :is(span,div) { color:#20201f !important; font-weight:600 !important; }
+}
+
+/* Cart page: products, conditions, totals and actions. */
+#mainHeader [data-mtu-part="hide"] { display:none !important; }
+#main_scale:has(> [role="main"][data-mtu-clean] [data-mtu-part="mtu-cart"]) {
+  & > footer { display:none !important; }
+  & #mainHeader, & #mainHeader > div, & #mainHeader > div > div { height:auto !important; }
+  & > [role="main"] {
+    font-family:system-ui,sans-serif; padding-block-end:64px;
+    & nav[aria-label] li:has(~ li) { display:none !important; }
+    & nav[aria-label] h1 { font:700 28px/1.3 system-ui,sans-serif !important; color:#20201f !important; }
+    & nav[aria-label], & nav[aria-label] :is(ol,li) { height:auto !important; }
+    /* The sticky offsets were measured with the banners in place. */
+    & div[style*="sticky"]:not([data-mtu-part="mtu-cart"]) { position:static !important; }
+    & :is(span,div)[style*="color"]:not([role="radio"],[role="alert"],[role="alert"] *,[data-mtu-part="mtu-cart"] [role="button"] *) { color:#20201f !important; }
+    & [role="button"][style*="background-color"]:not([data-mtu-part="mtu-cart"] *) {
+      background:none !important; padding:0 !important;
+      & span { font-weight:400 !important; color:#555552 !important; }
+    }
+    /* Dark text needs a light tag: tax notices, limits and stock over the photo. */
+    & :is(span,div)[style*="background"]:not(:empty,[style*="background-image"],[role],:has(a,input,select,h1,[role="radio"],[role="alert"]),[data-mtu-part="mtu-cart"],[data-mtu-part="mtu-cart"] *,[data-mtu-part="mtu-cart-note"],[data-mtu-part="mtu-cart-note"] *) {
+      background:#f1f1ef !important; color:#20201f !important; border-color:#e6e5e1 !important;
+    }
+    & [data-mtu-part="mtu-cart-note"] {
+      height:auto !important; min-height:0 !important; padding:8px 0 !important; margin-block:0 !important; background:none !important;
+      & img, & div:empty, & div:not(:has(span)) { display:none !important; }
+      & div { padding-inline-start:0 !important; margin-inline-start:0 !important; }
+      & span { font-size:14px !important; }
+    }
+    & [data-sc-strike] {
+      --decoColor:#85857f !important; --decoThickness:1px !important;
+      font-size:13px !important; font-weight:400 !important; color:#555552 !important;
+    }
+    & [role="button"][aria-describedby], & [role="button"][aria-describedby] > div > img { border-radius:8px; overflow:hidden; }
+  }
+  & [data-mtu-part="mtu-cart"] {
+    /* Temu fades the last 20px of this column. Keep the final notice above it. */
+    & > div:has(> [data-checkout-boundary]) { padding-block-end:24px !important; }
+    & [role="button"][style*="background-color"]:not([disabled],[aria-disabled="true"],[aria-busy="true"]) {
+      background:#20201f !important; border-radius:10px !important;
+      & > span:empty { background:#20201f !important; border:0 !important; border-radius:10px !important; }
+      & span:not(:empty) { color:white !important; }
+    }
+    & [role="button"]:not([style*="background-color"]) > span:empty { border:1px solid #c9c8c4 !important; border-radius:10px !important; }
+    & [role="button"] img { filter:grayscale(1); }
+    /* One short label. The native button, its action and its accessible name stay. */
+    & [data-mtu-part^="mtu-cart-pay"] {
+      display:flex !important; align-items:center; justify-content:center;
+      & > :not(span:empty) { display:none !important; }
+      &::after { position:relative; font:600 16px/1.3 system-ui,sans-serif; content:"Buy"; }
+      &:is(:lang(es),:lang(pt))::after { content:"Comprar"; }
+      &:lang(fr)::after { content:"Acheter"; }
+      &:lang(de)::after { content:"Kaufen"; }
+      &:lang(it)::after { content:"Acquista"; }
+    }
+    & [data-mtu-part="mtu-cart-pay"]:not([disabled],[aria-disabled="true"])::after { color:white; }
+    & [data-mtu-part="mtu-cart-paypal"] {
+      &::after { color:#20201f; content:"Pay with PayPal"; }
+      &:lang(es)::after { content:"Pagar con PayPal"; }
+      &:lang(pt)::after { content:"Pagar com PayPal"; }
+      &:lang(fr)::after { content:"Payer avec PayPal"; }
+      &:lang(de)::after { content:"Mit PayPal zahlen"; }
+      &:lang(it)::after { content:"Paga con PayPal"; }
+    }
+  }
+}

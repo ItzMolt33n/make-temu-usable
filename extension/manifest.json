@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Make Temu Usable — UI Cleaner",
+  "short_name": "Make Temu Usable",
+  "version": "0.2.0",
+  "default_locale": "en",
+  "description": "__MSG_description__",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Make Temu Usable",
+    "default_popup": "popup/index.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.temu.com/*"
+      ],
+      "all_frames": false,
+      "run_at": "document_start",
+      "js": [
+        "preferences.js",
+        "content/rules.js",
+        "content/engine.js",
+        "content/catalog.js",
+        "content/temu.js"
+      ],
+      "css": [
+        "content/styles.css"
+      ]
+    }
+  ]
+}

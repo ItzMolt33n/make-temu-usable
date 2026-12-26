@@ -1,0 +1,23 @@
+{
+  "description": {
+    "message": "Ripulisce Temu con un pulsante. Rimuove le promozioni, mantiene prezzi e condizioni. Estensione sperimentale e indipendente."
+  },
+  "clean": {
+    "message": "Pulisci Temu"
+  },
+  "restore": {
+    "message": "Ripristina Temu"
+  },
+  "on": {
+    "message": "Pulizia attivata"
+  },
+  "off": {
+    "message": "Pulizia disattivata"
+  },
+  "error": {
+    "message": "Impossibile salvare la modifica. Riprova."
+  },
+  "readError": {
+    "message": "Impossibile leggere l'impostazione. Riapri il pannello."
+  }
+}

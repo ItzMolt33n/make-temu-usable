@@ -1,0 +1,23 @@
+{
+  "description": {
+    "message": "Clean Temu with one button. Removes promotions, keeps prices and conditions. Independent, experimental extension."
+  },
+  "clean": {
+    "message": "Clean Temu"
+  },
+  "restore": {
+    "message": "Restore Temu"
+  },
+  "on": {
+    "message": "Cleaning is on"
+  },
+  "off": {
+    "message": "Cleaning is off"
+  },
+  "error": {
+    "message": "Could not save the change. Try again."
+  },
+  "readError": {
+    "message": "Could not load the setting. Reopen the panel."
+  }
+}

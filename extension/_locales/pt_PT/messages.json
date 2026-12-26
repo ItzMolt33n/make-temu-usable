@@ -1,0 +1,23 @@
+{
+  "description": {
+    "message": "Limpa a Temu com um botão. Remove promoções e mantém preços e condições. Extensão experimental e independente."
+  },
+  "clean": {
+    "message": "Limpar Temu"
+  },
+  "restore": {
+    "message": "Restaurar Temu"
+  },
+  "on": {
+    "message": "Limpeza ativada"
+  },
+  "off": {
+    "message": "Limpeza desativada"
+  },
+  "error": {
+    "message": "Não foi possível guardar a alteração. Tente novamente."
+  },
+  "readError": {
+    "message": "Não foi possível ler a definição. Abra novamente o painel."
+  }
+}

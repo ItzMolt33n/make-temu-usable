@@ -1,0 +1,22 @@
+* { box-sizing:border-box; }
+/* Chrome sizes the native popup from its content. A viewport cap can lock it to the initial width. */
+body {
+  width:256px; margin:0; padding:24px; text-align:center;
+  font:14px/1.45 system-ui,sans-serif; color:#20201f; background:white;
+}
+img { display:block; margin:0 auto; }
+h1 { margin:12px 0 24px; font-size:16px; font-weight:600; line-height:1.25; }
+button {
+  display:block; width:100%; min-height:44px; padding:8px 16px;
+  border:1px solid #20201f; border-radius:10px; background:#20201f; color:white;
+  font:inherit; font-size:15px; font-weight:600; cursor:pointer;
+}
+button:hover { background:#393936; }
+button:active { background:black; }
+button:focus-visible { outline:3px solid #164bac; outline-offset:2px; }
+/* Keep the space until the saved state is known, without a blank black box. */
+button:empty { visibility:hidden; }
+/* The button names the action. Screen readers also get the current state. */
+[role=status] { position:absolute; width:1px; height:1px; margin:0; overflow:hidden; clip-path:inset(50%); }
+[role=alert] { margin:12px 0 0; font-size:13px; }
+[role=alert]:empty { display:none; }

@@ -1,0 +1,23 @@
+{
+  "description": {
+    "message": "Nettoie Temu d'un seul bouton. Retire les promotions, garde les prix et les conditions. Extension expérimentale et indépendante."
+  },
+  "clean": {
+    "message": "Nettoyer Temu"
+  },
+  "restore": {
+    "message": "Restaurer Temu"
+  },
+  "on": {
+    "message": "Nettoyage activé"
+  },
+  "off": {
+    "message": "Nettoyage désactivé"
+  },
+  "error": {
+    "message": "Impossible d'enregistrer la modification. Réessayez."
+  },
+  "readError": {
+    "message": "Impossible de lire le réglage. Rouvrez le panneau."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "chrome": "159.0.8154.113",
+  "tests": {
+    "Panel": "One button, keyboard, announced state, rapid clicks, failed save, restart",
+    "Migration": "Original, Light, Focus, invalid values and new install",
+    "Site": "Packaged scripts on local pages under the shop address",
+    "T12": "Two demo tabs + popup",
+    "T01": "Native price, reviews, duplicate offer and mixed action",
+    "T02": "Both minimum order conditions",
+    "T03": "Free shipping, interval and conditional late credit",
+    "T04": "Qualifiers, unit, composition and expiry",
+    "T05": "Disclosure association through filtering and sorting",
+    "T06": "Single price mutation, native stock and unavailable size",
+    "T07": "Keyboard dialog, focus return, visible focus, scroll",
+    "T08": "Single, equivalent, offscreen and disabled cart links",
+    "T09": "Ten rapid switches, no residual work, node identity & selection",
+    "T10": "Product replacement, results, payment, history, mismatched routes",
+    "T11": "Reused text, late condition, nested control and disclosure",
+    "T14": "Unknown page, malformed subtree, isolated faults and failed popup saves",
+    "T15": "Delayed recommendations and stable mutation counter",
+    "Layout": "Three widths at 100% and 200% Chrome zoom, plus reduced motion",
+    "T13": "ES panel/EN product and EN panel/ES product",
+    "Languages": "French, German, Italian and both Portuguese panels, description, failed save and size",
+    "T16": "ZIP, clean permissions, English fallback, no page external requests or unexpected storage"
+  },
+  "externalRequests": 0,
+  "pageErrors": 0
+}
