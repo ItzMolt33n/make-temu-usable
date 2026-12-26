@@ -1,5 +1,7 @@
 # Make Temu Usable — UI Cleaner
 
+[![Buy me a coffee on Ko-fi](art/coffee-en.svg)](https://ko-fi.com/molt33n)
+
 I came here to buy a dog bed. Why am I spinning a wheel?
 
 **0.2.1 · Experimental.** One button cleans Temu. The same button restores it. Cleaning puts the product, its price and its conditions first on the home page, search, categories, product pages and the cart. Tested on the live store in Mexico with a desktop window. Other regions and languages have only been tested offline.
@@ -60,6 +62,10 @@ Chrome needs this mode for any extension installed from outside its store. It ma
 | The extension disappeared or shows an error | The folder was moved or deleted. Repeat steps 2 to 5. |
 
 It does not update by itself. See [how to update](#update-restore-or-remove).
+
+## Support the project
+
+MTU is free. If you find it useful, you can [buy me a coffee on Ko-fi](https://ko-fi.com/molt33n). Donating doesn't unlock anything. Independent project, not affiliated with Temu.
 
 ## What it hides
 

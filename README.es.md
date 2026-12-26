@@ -1,5 +1,7 @@
 # Make Temu Usable — UI Cleaner
 
+[![Invítame un café en Ko-fi](art/coffee-es.svg)](https://ko-fi.com/molt33n)
+
 Vine a comprar una cama para mi perro. ¿Por qué estoy girando una ruleta?
 
 **0.2.1 · Experimental.** Un botón limpia Temu. El mismo botón lo restaura. La limpieza pone primero el producto, su precio y sus condiciones en la portada, la búsqueda, las categorías, las fichas y el carrito. Se probó en la tienda real de México con ventana de escritorio. Otras regiones e idiomas solo se han probado sin conexión.
@@ -60,6 +62,10 @@ Chrome pide este modo para cualquier extensión que no venga de su tienda. Puede
 | La extensión desapareció o muestra un error | La carpeta se movió o se borró. Repite los pasos 2 a 5. |
 
 No se actualiza sola. Mira [cómo actualizar](#actualizar-restaurar-y-desinstalar).
+
+## Apoyar el proyecto
+
+MTU es gratis. Si te sirvió, puedes [invitarme un café en Ko-fi](https://ko-fi.com/molt33n). Donar no desbloquea nada. Proyecto independiente, sin afiliación con Temu.
 
 ## Qué oculta
 

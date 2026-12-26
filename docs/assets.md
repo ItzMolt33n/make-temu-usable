@@ -8,6 +8,8 @@ Ejecuta `node tests/icons.cjs` para generar los iconos de 16, 32, 48 y 128 px y 
 
 La hoja de cuatro fotografías ficticias `demo/bed.png` se generó con la herramienta integrada image_gen para la demostración. No contiene capturas de usuarios. El navegador muestra una celda por vista. No se distribuye con la extensión.
 
+Los botones `art/coffee-en.svg` y `art/coffee-es.svg` se dibujaron para los README. No se distribuyen con la extensión.
+
 ## Prompt
 
 Use case: product-mockup. One landscape 4:3 contact sheet asset for a simulated shopping catalog. Four professional product photographs edge to edge in a precise 2x2 grid. Split exactly at 50% horizontally and vertically. No margins, gutters, separators, text, logos, tags or numbers. Each photo is a landscape rectangle. Same cozy chocolate brown plush tunnel cave pet bed with a large round soft opening, thick rolled edge and subtle quilted bands. Soft warm sunlight from a window on the left, oatmeal rug, softly blurred natural oak and linen furnishings, premium photorealistic editorial still life. TOP LEFT: adorable tiny cream Pomeranian with eyes closed sleeping inside this brown pet bed, face resting on plush lip, whole bed visible in frame, three-quarter angle. TOP RIGHT: same bed empty, front view straight into the opening, whole object in frame. BOTTOM LEFT: full side view of the same brown tunnel bed, empty and showing quilted structure. BOTTOM RIGHT: macro close-up on the fluffy folded texture and seam of the brown fabric. Detailed realistic photography, natural warm tones. Every image fills its own quarter entirely.

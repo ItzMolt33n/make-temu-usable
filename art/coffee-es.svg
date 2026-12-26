@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="44" viewBox="0 0 206 44" role="img" aria-label="Invítame un café">
+  <rect width="206" height="44" rx="22" fill="#ff8a1e"/>
+  <g fill="none" stroke="#20201f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 18h17v8a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7zM35 20h2.5a4 4 0 0 1 0 8H35M23 10v4M29 10v4"/>
+  </g>
+  <text x="52" y="28" fill="#20201f" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600">Invítame un café</text>
+</svg>
