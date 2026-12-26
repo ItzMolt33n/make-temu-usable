@@ -1,6 +1,6 @@
 # Make Temu Usable — UI Cleaner
 
-[![Buy me a coffee on Ko-fi](art/coffee-en.svg)](https://ko-fi.com/molt33n)
+[![Support me on Ko-fi](art/kofi.svg)](https://ko-fi.com/S6C62D6RJ3)
 
 I came here to buy a dog bed. Why am I spinning a wheel?
 

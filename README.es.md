@@ -1,6 +1,6 @@
 # Make Temu Usable — UI Cleaner
 
-[![Invítame un café en Ko-fi](art/coffee-es.svg)](https://ko-fi.com/molt33n)
+[![Support me on Ko-fi](art/kofi.svg)](https://ko-fi.com/S6C62D6RJ3)
 
 Vine a comprar una cama para mi perro. ¿Por qué estoy girando una ruleta?
 

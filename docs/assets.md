@@ -8,7 +8,7 @@ Ejecuta `node tests/icons.cjs` para generar los iconos de 16, 32, 48 y 128 px y 
 
 La hoja de cuatro fotografías ficticias `demo/bed.png` se generó con la herramienta integrada image_gen para la demostración. No contiene capturas de usuarios. El navegador muestra una celda por vista. No se distribuye con la extensión.
 
-Los botones `art/coffee-en.svg` y `art/coffee-es.svg` se dibujaron para los README. No se distribuyen con la extensión.
+El botón `art/kofi.svg` reproduce el diseño del widget de Ko-fi, porque GitHub no ejecuta scripts en los README. No se distribuye con la extensión.
 
 ## Prompt
 
